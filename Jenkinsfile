@@ -13,6 +13,14 @@ pipeline {
                     for (dir in dirs) {
                         echo "Building Docker image in directory: ${dir}"
 
+                        if (dir == "./instana"){
+                            echo "instana"
+                        }
+                        else { 
+                        echo "else"
+                        
+                        }
+
 
 
 
